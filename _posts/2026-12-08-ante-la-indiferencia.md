@@ -1,19 +1,19 @@
 ---
 layout: post
-title: Aprender a mirar cuando mirar ya no basta: Ante la indiferencia de nosotros (2026) de Nico Castañeda"
+title: "Aprender a mirar cuando mirar ya no basta: Ante la indiferencia de nosotros (2025) de Nico Castañeda"
 date: 2026-12-08
-author: 
+author: amapolafuentes
 description: "Ensayo sobre el cortometraje Ante la indiferencia de nosotros: la producción de la indiferencia a través de las imágenes del horror."
-categories: [críticas]
-tags: [Ante la indiferencia de nosotros, cortometraje, Palestina, Glauber Rocha, Harun Farocki, Susan Sontag]
-published: false
+categories: [cítricas]
+tags: [Ante la indiferencia de nosotros, cortometraje, Palestina, Nico Castañeda]
+published: true
 ---
-<img src="{{ 'assets/images/2026-12-08-ante-la-indiferencia-de-nosotros/ante-la-indiferencia-1.jpg' | relative_url }}"
-     alt="Ante la indiferencia de nosotros (2026)"  style="width:auto;max-height:463px;display:block;margin: 0 auto 2rem auto;">
+<img src="{{ 'assets/images/2026-12-08-ante-la-indiferencia/indiferencia-1.jpg' | relative_url }}"
+     alt="Ante la indiferencia de nosotros (2025)"  style="width:auto;max-height:463px;display:block;margin: 0 auto 2rem auto;">
 
-# Ante la indiferencia de nosotros.
+<span style="font-variant: small-caps;">*Ante la indiferencia de nosotros* (2025). Dir. Nico Castañeda. Cortometraje. 18 min. Digital. Color. [Disponible aquí](https://archive.org/details/ante-la-indiferencia-de-nosotros)</span>
+<br>
 
-<span style="font-variant: small-caps;">*Ante la indiferencia de nosotros* (2026). Dir. [nombre]. Cortometraje. [duración] min. [formato]. Color. [Tráiler.](URL)</span><br>
 
 Hay una frase de Glauber Rocha que abre este cortometraje: «Ni el latino comunica su verdadera miseria al hombre civilizado, ni el hombre civilizado comprende verdaderamente la miseria del latino». Quisiera comenzar ahí porque esta frase plantea un problema que excede con mucho la representación de Palestina. Plantea una pregunta sobre nosotros: ¿qué significa realmente ver el sufrimiento de otro?
 
@@ -40,6 +40,10 @@ Demasiada oscuridad impide ver. Pero demasiada luz también puede cegar.
 Ese es uno de los grandes problemas políticos de nuestra época: la historia ha comenzado a competir con el flujo. Ya no necesariamente recordamos acontecimientos. Recordamos fragmentos: una explosión, una bandera, un niño, un edificio destruido, una frase, un video de veinte segundos, un hashtag. Después otro. Y otro. Y otro. Hasta que la historia deja de aparecer como una estructura y comienza a aparecer como una sucesión infinita de estímulos.
 
 El acontecimiento ya no termina cuando termina el acontecimiento. Continúa circulando como mercancía visual.
+
+<img src="{{ 'assets/images/2026-12-08-ante-la-indiferencia/indiferencia-2.jpg' | relative_url }}" 
+     alt="Ante la indiferencia de nosotros (2025)" 
+    style="width:auto;max-height:463px;display:block;margin: 2rem auto 2rem auto;">
 
 Por eso este cortometraje no solamente pregunta qué imágenes debemos mostrar. Pregunta algo mucho más incómodo: ¿qué nos pasa a nosotros cuando las vemos?
 
@@ -81,8 +85,8 @@ Y quizá por eso esta película no nos pregunta únicamente qué hacemos con las
 
 Y, finalmente, qué estamos dispuestos a hacer nosotros con aquello que ya no podemos decir que no hemos visto.
 
-<img src="{{ 'assets/images/2026-12-08-ante-la-indiferencia-de-nosotros/ante-la-indiferencia-2.jpg' | relative_url }}"
-     alt="Ante la indiferencia de nosotros (2026)"
+<img src="{{ 'assets/images/2026-12-08-ante-la-indiferencia/indiferencia-3.jpg' | relative_url }}"
+     alt="Ante la indiferencia de nosotros (2025)"
      style="width:auto;max-height:463px;display:block;margin: 2rem auto 2rem auto;">
 <p style="margin-bottom: 6rem;">
 </p>
