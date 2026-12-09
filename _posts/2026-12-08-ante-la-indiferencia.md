@@ -9,10 +9,9 @@ tags: [Ante la indiferencia de nosotros, cortometraje, Palestina, Nico Castañed
 published: true
 ---
 <img src="{{ 'assets/images/2026-12-08-ante-la-indiferencia/indiferencia-1.jpg' | relative_url }}"
-     alt="Ante la indiferencia de nosotros (2025)"  style="width:auto;max-height:463px;display:block;margin: 0 auto 2rem auto;">
+     alt="Ante la indiferencia de nosotros (2025)"  style="width:auto;max-height:463px;display:block">
 
-<span style="font-variant: small-caps;">*Ante la indiferencia de nosotros* (2025). Dir. Nico Castañeda. Cortometraje. 18 min. Digital. Color. [Disponible aquí](https://archive.org/details/ante-la-indiferencia-de-nosotros)</span>
-<br>
+<span style="font-variant: small-caps; font-size: 95%; display: block; margin-bottom: 3.5rem;"><em>ante la indiferencia de nosotros</em> (2025). dir. nico castañeda. cortometraje. 18 min. digital. color. [disponible aquí](https://archive.org/details/ante-la-indiferencia-de-nosotros)</span>
 
 
 Hay una frase de Glauber Rocha que abre este cortometraje: «Ni el latino comunica su verdadera miseria al hombre civilizado, ni el hombre civilizado comprende verdaderamente la miseria del latino». Quisiera comenzar ahí porque esta frase plantea un problema que excede con mucho la representación de Palestina. Plantea una pregunta sobre nosotros: ¿qué significa realmente ver el sufrimiento de otro?
