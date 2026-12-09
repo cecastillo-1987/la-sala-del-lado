@@ -83,10 +83,17 @@ Porque el peligro no es solamente que dejemos de ver. El peligro es mucho peor: 
 
 Y quizá por eso esta película no nos pregunta únicamente qué hacemos con las imágenes del horror. Nos pregunta qué hacen esas imágenes con nosotros.
 
-Y, finalmente, qué estamos dispuestos a hacer nosotros con aquello que ya no podemos decir que no hemos visto.
+Y, finalmente, qué estamos dispuestos a hacer nosotros con aquello que ya no podemos decir que no hemos visto.■
 
 <img src="{{ 'assets/images/2026-12-08-ante-la-indiferencia/indiferencia-3.jpg' | relative_url }}"
      alt="Ante la indiferencia de nosotros (2025)"
      style="width:auto;max-height:463px;display:block;margin: 2rem auto 2rem auto;">
 <p style="margin-bottom: 6rem;">
 </p>
+
+<hr style="border: 0; border-top: 1px solid rgba(255,255,255,0.35); margin: 2rem 0;">
+<div class="small" style="font-size: 85%; line-height: 1.4;" markdown="1">
+<p style="text-align: right;"><em>Nota del editor: Amapola participó en la locución de la película comentada.</em></p>
+</div>
+
+
