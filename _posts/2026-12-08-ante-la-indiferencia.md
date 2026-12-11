@@ -1,12 +1,12 @@
 ---
 layout: post
 title: "Aprender a mirar cuando mirar ya no basta: Ante la indiferencia de nosotros (2025) de Nico Castañeda"
-date: 2026-12-08
+date: 2026-12-10
 author: amapolafuentes
 description: "Ensayo sobre el cortometraje Ante la indiferencia de nosotros: la producción de la indiferencia a través de las imágenes del horror."
 categories: [cítricas]
 tags: [Ante la indiferencia de nosotros, cortometraje, Palestina, Nico Castañeda]
-published: false
+published: true
 ---
 <img src="{{ 'assets/images/2026-12-08-ante-la-indiferencia/indiferencia-1.jpg' | relative_url }}"
      alt="Ante la indiferencia de nosotros (2025)"  style="width:auto;max-height:463px;display:block">
